@@ -1,7 +1,5 @@
 # SuperStore-Sales-Analysis-and-15-Day-Sales-Forecasting-Dashboard-using-Power-BI.
 
-# SuperStore Sales Analysis and Forecasting Dashboard
-
 ## Project Overview
 
 This project is based on SuperStore sales data, where I used Power BI to analyze sales performance, profit, customer segments, and product categories.
